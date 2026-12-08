@@ -790,6 +790,64 @@
   outline-color: var(--ar-ink);
 }
 
+
+/* ---------- photography ---------- */
+.ar-split {
+  display: grid;
+  gap: 40px;
+  align-items: center;
+}
+.ar-split-photo-first {
+  margin-top: 48px;
+}
+.ar-photo {
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+  aspect-ratio: 4 / 3;
+  background: var(--ar-ink-deep);
+  box-shadow: 0 30px 80px rgba(30, 6, 12, 0.28);
+}
+.ar-photo img {
+  object-fit: cover;
+}
+.ar-photo-tall {
+  aspect-ratio: 4 / 5;
+}
+.ar-stack {
+  display: grid;
+  gap: 14px;
+}
+.ar-stack .ar-card {
+  padding: 22px 24px;
+}
+.ar-stack .ar-card p {
+  margin-top: 6px;
+}
+.ar-grid-2x2 {
+  display: grid;
+  gap: 28px;
+}
+@media (min-width: 640px) {
+  .ar-grid-2x2 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (min-width: 900px) {
+  .ar-split {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 64px;
+  }
+  .ar-split-photo-first {
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+  .ar-photo-tall {
+    max-height: 70vh;
+    justify-self: end;
+    width: 100%;
+  }
+}
+
 /* ---------- dot navigation ---------- */
 .ar-dots {
   display: none;

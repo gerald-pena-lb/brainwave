@@ -1,3 +1,4 @@
+import Image from "next/image";
 import "./airene.css";
 import { SiteHeader, SiteFooter } from "../components/SiteChrome";
 import Reveal from "../components/Reveal";
@@ -255,7 +256,8 @@ export default function AirenePage() {
 
         {/* 3. SOLUTION */}
         <Slide id="meet" tone="gold" next="how-it-works">
-          <Reveal className="ar-narrow">
+          <div className="ar-split">
+          <Reveal>
             <Eyebrow>The solution</Eyebrow>
             <h2 className="ar-h2 ar-h2-xl">Meet AIrene.</h2>
             <p className="ar-big">
@@ -268,6 +270,15 @@ export default function AirenePage() {
             </p>
             <ModelStrip />
           </Reveal>
+          <Reveal as="figure" className="ar-photo ar-photo-tall">
+            <Image
+              src="/images/speaking-practice.jpg"
+              alt="A student wearing headphones speaks toward a tablet during practice"
+              fill
+              sizes="(max-width: 900px) 100vw, 40vw"
+            />
+          </Reveal>
+          </div>
         </Slide>
 
         {/* 4. HOW IT WORKS */}
@@ -296,7 +307,16 @@ export default function AirenePage() {
             <Eyebrow>For academies</Eyebrow>
             <h2 className="ar-h2">Built for teachers running real classes.</h2>
           </Reveal>
-          <Reveal className="ar-grid-2">
+          <div className="ar-split ar-split-photo-first">
+          <Reveal as="figure" className="ar-photo">
+            <Image
+              src="/images/small-group.jpg"
+              alt="A teacher kneels beside three students and points at a tablet they are sharing"
+              fill
+              sizes="(max-width: 900px) 100vw, 45vw"
+            />
+          </Reveal>
+          <Reveal className="ar-stack">
             {ACADEMY.map(([t, d]) => (
               <div key={t} className="ar-card ar-card-bar">
                 <h3>{t}</h3>
@@ -304,6 +324,7 @@ export default function AirenePage() {
               </div>
             ))}
           </Reveal>
+          </div>
           <ModelStrip current="Teach" />
         </Slide>
 
@@ -313,7 +334,16 @@ export default function AirenePage() {
             <Eyebrow>What families receive</Eyebrow>
             <h2 className="ar-h2">Clarity parents can hold in their hands.</h2>
           </Reveal>
-          <Reveal className="ar-grid-4">
+          <div className="ar-split ar-split-photo-first">
+          <Reveal as="figure" className="ar-photo">
+            <Image
+              src="/images/parent-report.jpg"
+              alt="A parent and child smile while reading a progress report on a tablet at home"
+              fill
+              sizes="(max-width: 900px) 100vw, 45vw"
+            />
+          </Reveal>
+          <Reveal className="ar-grid-2x2">
             {FAMILIES.map(([t, d], i) => (
               <div key={t} className="ar-card-ghost">
                 <span aria-hidden="true" className="ar-num">
@@ -324,6 +354,7 @@ export default function AirenePage() {
               </div>
             ))}
           </Reveal>
+          </div>
           <ModelStrip current="Prove" />
         </Slide>
 

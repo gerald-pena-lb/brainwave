@@ -219,6 +219,13 @@ h3 {
 /* ---------- Hero ---------- */
 .hero {
   padding: 128px 0 136px;
+}
+@media (min-width: 981px) {
+  .hero {
+    padding-bottom: 224px;
+  }
+}
+.hero {
   background:
     radial-gradient(ellipse at 80% 0%, rgba(217, 154, 22, 0.1), transparent 55%),
     var(--black);
@@ -618,6 +625,93 @@ h3 {
 }
 .footer .logo-word {
   color: var(--ink);
+}
+
+
+/* ---------- Photography ---------- */
+.hero-photo,
+.wide-photo,
+.side-photo {
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+  background: var(--black-2);
+}
+.hero-photo img,
+.wide-photo img,
+.side-photo img {
+  object-fit: cover;
+}
+.hero-visual {
+  position: relative;
+}
+.hero-photo {
+  aspect-ratio: 4 / 5;
+  box-shadow: 0 40px 100px rgba(30, 6, 12, 0.5);
+}
+.hero-photo img {
+  object-position: 28% center;
+}
+.hero-visual .room {
+  position: relative;
+  margin-top: -120px;
+  margin-left: 24px;
+  margin-right: 24px;
+  padding: 20px;
+}
+.hero-visual .room-grid {
+  gap: 6px;
+}
+.hero-visual .tile {
+  padding: 8px;
+}
+.wide-photo {
+  aspect-ratio: 21 / 9;
+  margin-top: 56px;
+}
+.wide-photo img {
+  object-position: center 35%;
+}
+.owners-layout {
+  display: grid;
+  gap: 48px;
+  margin: 56px 0 104px;
+}
+.owners-layout .owner-grid {
+  grid-template-columns: 1fr;
+  margin: 0;
+}
+.side-photo {
+  aspect-ratio: 4 / 3;
+}
+.side-photo img {
+  object-position: 40% center;
+}
+@media (min-width: 981px) {
+  .hero-visual .room {
+    position: absolute;
+    left: -72px;
+    right: auto;
+    bottom: -150px;
+    width: 380px;
+    margin: 0;
+  }
+  .owners-layout {
+    grid-template-columns: 1fr 1fr;
+    gap: 72px;
+    align-items: center;
+  }
+  .side-photo {
+    aspect-ratio: 4 / 5;
+  }
+}
+@media (max-width: 640px) {
+  .wide-photo {
+    aspect-ratio: 4 / 3;
+  }
+  .hero-visual .room {
+    margin: -64px 12px 0;
+  }
 }
 
 /* ---------- Responsive ---------- */

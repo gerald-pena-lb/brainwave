@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { BOOKING_URL, CONTACT_EMAIL } from "./config";
 import { SiteHeader, SiteFooter } from "./components/SiteChrome";
@@ -129,24 +130,35 @@ export default function Home() {
               </p>
             </div>
 
-            <div className="room" aria-label="Example of the Room View dashboard">
-              <div className="room-head">
-                <span className="room-title">Room View</span>
-                <span className="room-live">
-                  <span className="dot" /> Live
-                </span>
-              </div>
-              <div className="room-grid">
-                {ROOM.map(([name, s]) => (
-                  <div key={name} className={`tile tile-${s}`}>
-                    <span className="tile-name">{name}</span>
-                    <span className="tile-status">{STATUS_LABEL[s]}</span>
-                  </div>
-                ))}
-              </div>
-              <div className="room-move">
-                <span className="room-move-label">Next best move</span>
-                <p>Carla, Finn and Kim are mixing up past tense on irregular verbs. Pull them together for a 3-minute mini-lesson.</p>
+            <div className="hero-visual">
+              <figure className="hero-photo">
+                <Image
+                  src="/images/hero-classroom.jpg"
+                  alt="A teacher with a tablet leads a class of students working on their own tablets"
+                  fill
+                  priority
+                  sizes="(max-width: 980px) 100vw, 46vw"
+                />
+              </figure>
+              <div className="room" aria-label="Example of the Room View dashboard">
+                <div className="room-head">
+                  <span className="room-title">Room View</span>
+                  <span className="room-live">
+                    <span className="dot" /> Live
+                  </span>
+                </div>
+                <div className="room-grid">
+                  {ROOM.map(([name, s]) => (
+                    <div key={name} className={`tile tile-${s}`}>
+                      <span className="tile-name">{name}</span>
+                      <span className="tile-status">{STATUS_LABEL[s]}</span>
+                    </div>
+                  ))}
+                </div>
+                <div className="room-move">
+                  <span className="room-move-label">Next best move</span>
+                  <p>Carla, Finn and Kim are mixing up past tense on irregular verbs. Pull them together for a 3-minute mini-lesson.</p>
+                </div>
               </div>
             </div>
           </div>
@@ -209,6 +221,14 @@ export default function Home() {
               <br />
               <span className="hl">The teacher</span> does the teaching.
             </h2>
+            <figure className="wide-photo">
+              <Image
+                src="/images/teacher-dashboard.jpg"
+                alt="A teacher checks a class dashboard on a tablet while students practice on their own tablets"
+                fill
+                sizes="(max-width: 1200px) 100vw, 1144px"
+              />
+            </figure>
             <div className="feature-grid">
               {FEATURES.map((f) => (
                 <div key={f.name} className="feature">
@@ -253,13 +273,23 @@ export default function Home() {
             <h2 className="h2">
               Built to grow <span className="hl">your academy</span>.
             </h2>
-            <div className="owner-grid">
-              {OWNER_WINS.map(([t, d]) => (
-                <div key={t} className="owner">
-                  <h3>{t}</h3>
-                  <p>{d}</p>
-                </div>
-              ))}
+            <div className="owners-layout">
+              <figure className="side-photo">
+                <Image
+                  src="/images/small-group.jpg"
+                  alt="A teacher kneels beside three students and points at a tablet they are sharing"
+                  fill
+                  sizes="(max-width: 980px) 100vw, 40vw"
+                />
+              </figure>
+              <div className="owner-grid">
+                {OWNER_WINS.map(([t, d]) => (
+                  <div key={t} className="owner">
+                    <h3>{t}</h3>
+                    <p>{d}</p>
+                  </div>
+                ))}
+              </div>
             </div>
 
             <div className="compare">
