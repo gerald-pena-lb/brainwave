@@ -1,4 +1,5 @@
-import { BOOKING_URL, CONTACT_EMAIL, AIRENE_URL } from "./config";
+import Link from "next/link";
+import { BOOKING_URL, CONTACT_EMAIL } from "./config";
 import { SiteHeader, SiteFooter } from "./components/SiteChrome";
 
 const STEPS = [
@@ -57,7 +58,7 @@ const PLATFORMS = [
     subject: "English",
     text: "Grammar, reading, listening, speaking and writing. Live tutoring with an AI voice.",
     status: "First platform",
-    href: AIRENE_URL,
+    href: "/airene",
   },
   {
     name: "Math",
@@ -235,9 +236,9 @@ export default function Home() {
                   <p className="platform-subject">{p.subject}</p>
                   <p>{p.text}</p>
                   {p.href && (
-                    <a href={p.href} className="platform-link">
+                    <Link href={p.href} className="platform-link">
                       Explore {p.name} <span aria-hidden="true">→</span>
-                    </a>
+                    </Link>
                   )}
                 </div>
               ))}

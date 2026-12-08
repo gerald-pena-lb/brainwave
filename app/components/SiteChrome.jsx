@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { AIRENE_URL } from "../config";
 
 export function Logo() {
   return (
@@ -21,9 +20,9 @@ export function SiteHeader({ ctaHref, ctaLabel }) {
         <nav className="nav-links" aria-label="Main">
           <Link href="/#model">The model</Link>
           <Link href="/#classroom">In class</Link>
-          <a href={AIRENE_URL} className="nav-keep">
+          <Link href="/airene" className="nav-keep">
             AIrene
-          </a>
+          </Link>
           <Link href="/#owners">For academies</Link>
         </nav>
         <a href={ctaHref} className="btn btn-yellow btn-sm">

@@ -98,6 +98,22 @@ h3 {
 .btn-sm {
   padding: 10px 20px;
   font-size: 14px;
+  white-space: nowrap;
+}
+@media (max-width: 420px) {
+  .btn-sm {
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+  .nav-inner {
+    gap: 12px;
+  }
+  .nav .logo-word {
+    font-size: 18px;
+  }
+  .nav .logo-sub {
+    letter-spacing: 0.32em;
+  }
 }
 .btn-yellow {
   background: var(--yellow);
@@ -629,4 +645,12 @@ h3 {
 .on-yellow :focus-visible,
 .on-light :focus-visible {
   outline-color: var(--black);
+}
+
+/* Very small phones: not enough room for the AIrene link beside the logo and button.
+   The AIrene card on the homepage still links to /airene. */
+@media (max-width: 379px) {
+  .nav-links .nav-keep {
+    display: none;
+  }
 }
