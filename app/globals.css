@@ -6,6 +6,8 @@
   --yellow: #ffd400;
   --yellow-soft: #fff3a6;
   --white: #ffffff;
+  --offwhite: #fafaf7;
+  --ink-soft: #3d3d3d;
   --grey: #a3a3a3;
   --radius: 14px;
 }
@@ -433,6 +435,17 @@ h3 {
   font-weight: 500;
 }
 
+.platform-link {
+  display: inline-block;
+  margin-top: 20px;
+  font-weight: 800;
+  border-bottom: 3px solid currentColor;
+  padding-bottom: 2px;
+}
+.platform-link:hover {
+  opacity: 0.75;
+}
+
 /* Owners */
 .owner-grid {
   display: grid;
@@ -554,7 +567,7 @@ h3 {
   .platform-grid {
     grid-template-columns: 1fr 1fr;
   }
-  .nav-links {
+  .nav-links a:not(.nav-keep) {
     display: none;
   }
 }
@@ -579,4 +592,41 @@ h3 {
   .room-grid {
     grid-template-columns: repeat(3, 1fr);
   }
+}
+
+/* ---------- Scroll reveal (see components/Reveal.jsx) ---------- */
+.reveal-armed {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal-armed.reveal-in {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal-armed {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .dot {
+    animation: none;
+  }
+}
+
+/* Visible keyboard focus everywhere */
+:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 3px;
+}
+.section-yellow :focus-visible,
+.cta :focus-visible,
+.platform-main :focus-visible,
+.on-yellow :focus-visible,
+.on-light :focus-visible {
+  outline-color: var(--black);
 }

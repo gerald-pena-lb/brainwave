@@ -1,4 +1,5 @@
-import { BOOKING_URL, CONTACT_EMAIL } from "./config";
+import { BOOKING_URL, CONTACT_EMAIL, AIRENE_URL } from "./config";
+import { SiteHeader, SiteFooter } from "./components/SiteChrome";
 
 const STEPS = [
   {
@@ -56,6 +57,7 @@ const PLATFORMS = [
     subject: "English",
     text: "Grammar, reading, listening, speaking and writing. Live tutoring with an AI voice.",
     status: "First platform",
+    href: AIRENE_URL,
   },
   {
     name: "Math",
@@ -93,34 +95,10 @@ const ROOM = [
 
 const STATUS_LABEL = { ok: "On track", help: "Needs you", ahead: "Ahead" };
 
-function Logo() {
-  return (
-    <a href="#top" className="logo" aria-label="Borderless Education home">
-      <span className="logo-word">
-        BORDER<span className="logo-ai">LESS</span>
-      </span>
-      <span className="logo-sub">EDUCATION</span>
-    </a>
-  );
-}
-
 export default function Home() {
   return (
     <>
-      <header className="nav">
-        <div className="wrap nav-inner">
-          <Logo />
-          <nav className="nav-links" aria-label="Main">
-            <a href="#model">The model</a>
-            <a href="#classroom">In class</a>
-            <a href="#platforms">Platforms</a>
-            <a href="#owners">For academies</a>
-          </nav>
-          <a href={BOOKING_URL} className="btn btn-yellow btn-sm">
-            Book a pilot
-          </a>
-        </div>
-      </header>
+      <SiteHeader ctaHref={BOOKING_URL} ctaLabel="Book a pilot" />
 
       <main id="top">
         {/* HERO */}
@@ -256,6 +234,11 @@ export default function Home() {
                   <h3 className="platform-name">{p.name}</h3>
                   <p className="platform-subject">{p.subject}</p>
                   <p>{p.text}</p>
+                  {p.href && (
+                    <a href={p.href} className="platform-link">
+                      Explore {p.name} <span aria-hidden="true">→</span>
+                    </a>
+                  )}
                 </div>
               ))}
             </div>
@@ -309,13 +292,7 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="footer">
-        <div className="wrap footer-inner">
-          <Logo />
-          <p>One teacher. Every student seen.</p>
-          <p className="footer-copy">© {new Date().getFullYear()} Borderless Education</p>
-        </div>
-      </footer>
+      <SiteFooter />
     </>
   );
 }
