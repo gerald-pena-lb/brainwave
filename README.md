@@ -1,6 +1,6 @@
-# Brainwave Learning
+# Borderless Education
 
-Website for Brainwave Learning: agentic AI platforms for English and math academies.
+Website for Borderless Education: agentic AI platforms for English and math academies.
 
 **One teacher. Every student seen.**
 

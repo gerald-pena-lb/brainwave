@@ -81,7 +81,7 @@ const OWNER_WINS = [
 const COMPARE = [
   ["LMS", "Stores content and tracks attendance. Does not teach or guide the teacher."],
   ["AI tutoring apps", "One student, one AI, at home. Leaves the teacher and the academy out."],
-  ["Brainwave", "Diagnoses, plans, teaches live with an agent per student, and proves progress."],
+  ["Borderless", "Diagnoses, plans, teaches live with an agent per student, and proves progress."],
 ];
 
 // Illustrative Room View tiles for the hero mockup.
@@ -95,11 +95,11 @@ const STATUS_LABEL = { ok: "On track", help: "Needs you", ahead: "Ahead" };
 
 function Logo() {
   return (
-    <a href="#top" className="logo" aria-label="Brainwave Learning home">
+    <a href="#top" className="logo" aria-label="Borderless Education home">
       <span className="logo-word">
-        BR<span className="logo-ai">AI</span>NWAVE
+        BORDER<span className="logo-ai">LESS</span>
       </span>
-      <span className="logo-sub">LEARNING</span>
+      <span className="logo-sub">EDUCATION</span>
     </a>
   );
 }
@@ -134,7 +134,7 @@ export default function Home() {
                 <span className="hl">Every student</span> seen.
               </h1>
               <p className="hero-sub">
-                Brainwave Learning gives every student in a class of 10 to 20 their own AI agent,
+                Borderless Education gives every student in a class of 10 to 20 their own AI agent,
                 and gives the teacher one live view of the whole room.
               </p>
               <div className="hero-ctas">
@@ -247,7 +247,7 @@ export default function Home() {
             <p className="eyebrow">Platforms</p>
             <h2 className="h2">One engine. Every subject.</h2>
             <p className="lead">
-              Each Brainwave platform runs the same Diagnose, Plan, Teach, Prove loop, with its own diagnostic, skill map and AI tutor.
+              Each Borderless platform runs the same Diagnose, Plan, Teach, Prove loop, with its own diagnostic, skill map and AI tutor.
             </p>
             <div className="platform-grid">
               {PLATFORMS.map((p, i) => (
@@ -281,7 +281,7 @@ export default function Home() {
             <div className="compare">
               <h3 className="compare-title">More than an LMS</h3>
               {COMPARE.map(([name, text]) => (
-                <div key={name} className={`compare-row ${name === "Brainwave" ? "compare-us" : ""}`}>
+                <div key={name} className={`compare-row ${name === "Borderless" ? "compare-us" : ""}`}>
                   <span className="compare-name">{name}</span>
                   <span className="compare-text">{text}</span>
                 </div>
@@ -293,7 +293,7 @@ export default function Home() {
         {/* CTA */}
         <section id="contact" className="cta">
           <div className="wrap cta-inner">
-            <h2 className="cta-title">Bring Brainwave to your academy.</h2>
+            <h2 className="cta-title">Bring Borderless to your academy.</h2>
             <p className="cta-sub">
               Start with a one-season pilot. We diagnose your students, run the classroom layer with your teachers, and show you the results.
             </p>
@@ -313,7 +313,7 @@ export default function Home() {
         <div className="wrap footer-inner">
           <Logo />
           <p>One teacher. Every student seen.</p>
-          <p className="footer-copy">© {new Date().getFullYear()} Brainwave Learning</p>
+          <p className="footer-copy">© {new Date().getFullYear()} Borderless Education</p>
         </div>
       </footer>
     </>

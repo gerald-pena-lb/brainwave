@@ -6,7 +6,7 @@ import "@fontsource/montserrat/900.css";
 import "./globals.css";
 
 export const metadata = {
-  title: "Brainwave Learning | One teacher. Every student seen.",
+  title: "Borderless Education | One teacher. Every student seen.",
   description:
     "Agentic AI platforms for English and math academies. Every student gets their own AI agent, and the teacher sees the whole room live.",
 };
