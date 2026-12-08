@@ -1,23 +1,24 @@
 /*
  * Borderless Education: design system.
- * Direction: elegant and refined. Black, ivory and a muted gold from the
- * yellow family. Montserrat in lighter weights with tracked uppercase labels,
+ * Direction: elegant and refined, in AIrene's palette: deep maroon ink,
+ * warm paper and marigold gold. Montserrat in lighter weights with tracked uppercase labels,
  * hairline rules, generous whitespace. All text pairs pass WCAG AA.
  */
 :root {
-  --black: #0e0e0e;
-  --black-2: #161616;
-  --black-3: #222222;
-  --line-dark: #2e2c29;
-  --ivory: #faf8f3;
-  --stone: #f2eee6;
-  --line: #e2dccf;
-  --ink: #1a1a1a;
-  --muted: #5c5852;
-  --muted-dark: #b8b2a7;
-  --gold: #d4b45a; /* on black */
-  --gold-deep: #7f6219; /* on ivory and stone */
-  --white: #ffffff;
+  /* AIrene palette, used across the whole site */
+  --black: #6a1b2a; /* ink: dark sections */
+  --black-2: #4f1420; /* deep ink: cards on dark, nav */
+  --black-3: #5a1725;
+  --line-dark: rgba(251, 244, 230, 0.18);
+  --ivory: #fbf4e6; /* paper */
+  --stone: #f4e8d2;
+  --line: #ead9be;
+  --ink: #6a1b2a;
+  --muted: #8c524c;
+  --muted-dark: #e6d3bc; /* soft text on ink */
+  --gold: #d99a16; /* marigold, on ink */
+  --gold-deep: #b81d2c; /* red accent on paper */
+  --white: #fffdf7;
   --radius: 2px;
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
@@ -139,7 +140,7 @@ h3 {
   background: var(--ivory);
 }
 .btn-outline {
-  border-color: rgba(250, 248, 243, 0.4);
+  border-color: rgba(251, 244, 230, 0.45);
   color: var(--ivory);
 }
 .btn-outline:hover {
@@ -151,7 +152,7 @@ h3 {
   color: var(--ivory);
 }
 .btn-dark:hover {
-  background: var(--black-3);
+  background: var(--black-2);
 }
 
 /* ---------- Logo ---------- */
@@ -187,7 +188,7 @@ h3 {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: rgba(14, 14, 14, 0.92);
+  background: rgba(79, 20, 32, 0.94);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--line-dark);
   color: var(--ivory);
@@ -219,7 +220,7 @@ h3 {
 .hero {
   padding: 128px 0 136px;
   background:
-    radial-gradient(ellipse at 80% 0%, rgba(212, 180, 90, 0.1), transparent 55%),
+    radial-gradient(ellipse at 80% 0%, rgba(217, 154, 22, 0.1), transparent 55%),
     var(--black);
   color: var(--ivory);
 }
@@ -265,7 +266,7 @@ h3 {
   border: 1px solid var(--line-dark);
   border-radius: 6px;
   padding: 28px;
-  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 40px 100px rgba(30, 6, 12, 0.5);
 }
 .room-head {
   display: flex;
@@ -328,7 +329,7 @@ h3 {
   color: var(--muted-dark);
 }
 .tile-help {
-  background: rgba(212, 180, 90, 0.14);
+  background: rgba(217, 154, 22, 0.14);
   border-color: var(--gold);
 }
 .tile-help .tile-status {
@@ -351,7 +352,7 @@ h3 {
 .room-move p {
   font-size: 14px;
   font-weight: 400;
-  color: #e7e2d8;
+  color: var(--muted-dark);
   margin-top: 8px;
 }
 
@@ -460,7 +461,7 @@ h3 {
 }
 .platform-main {
   border-color: var(--gold);
-  background: linear-gradient(180deg, rgba(212, 180, 90, 0.08), rgba(212, 180, 90, 0) 70%), var(--black-2);
+  background: linear-gradient(180deg, rgba(217, 154, 22, 0.08), rgba(217, 154, 22, 0) 70%), var(--black-2);
 }
 .platform-status {
   align-self: flex-start;
@@ -490,7 +491,7 @@ h3 {
   margin-bottom: 20px;
 }
 .platform p:not(.platform-subject) {
-  color: #d8d2c6;
+  color: var(--muted-dark);
   font-size: 15px;
 }
 .platform-link {
