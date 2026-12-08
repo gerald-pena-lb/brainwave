@@ -25,7 +25,7 @@ export function SiteHeader({ ctaHref, ctaLabel }) {
           </Link>
           <Link href="/#owners">For academies</Link>
         </nav>
-        <a href={ctaHref} className="btn btn-yellow btn-sm">
+        <a href={ctaHref} className="btn btn-gold btn-sm">
           {ctaLabel}
         </a>
       </div>

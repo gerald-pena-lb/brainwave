@@ -117,7 +117,7 @@ export default function Home() {
                 and gives the teacher one live view of the whole room.
               </p>
               <div className="hero-ctas">
-                <a href={BOOKING_URL} className="btn btn-yellow">
+                <a href={BOOKING_URL} className="btn btn-gold">
                   Book a pilot
                 </a>
                 <a href="#model" className="btn btn-outline">
@@ -183,11 +183,11 @@ export default function Home() {
         </section>
 
         {/* MODEL */}
-        <section id="model" className="section section-yellow">
+        <section id="model" className="section section-stone">
           <div className="wrap">
-            <p className="eyebrow eyebrow-dark">How it works</p>
-            <h2 className="h2 dark">Diagnose. Plan. Teach. Prove.</h2>
-            <p className="lead dark">Four steps, from first test to real progress. Then the loop starts again.</p>
+            <p className="eyebrow eyebrow-deep">How it works</p>
+            <h2 className="h2">Diagnose. Plan. Teach. Prove.</h2>
+            <p className="lead">Four steps, from first test to real progress. Then the loop starts again.</p>
             <ol className="steps">
               {STEPS.map((s) => (
                 <li key={s.n} className="step">
@@ -281,7 +281,7 @@ export default function Home() {
             <p className="cta-sub">
               Start with a one-season pilot. We diagnose your students, run the classroom layer with your teachers, and show you the results.
             </p>
-            <a href={BOOKING_URL} className="btn btn-black">
+            <a href={BOOKING_URL} className="btn btn-dark">
               Book a pilot
             </a>
             {CONTACT_EMAIL && (
