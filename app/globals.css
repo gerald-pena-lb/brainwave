@@ -1,24 +1,26 @@
 /*
  * Borderless Education: design system.
- * Direction: elegant and refined, in AIrene's palette: deep maroon ink,
- * warm paper and marigold gold. Montserrat in lighter weights with tracked uppercase labels,
+ * Direction: elegant and refined. Black, white and soft neutrals,
+ * tied together with blue. Montserrat in lighter weights with tracked uppercase labels,
  * hairline rules, generous whitespace. All text pairs pass WCAG AA.
  */
 :root {
-  /* AIrene palette, used across the whole site */
-  --black: #6a1b2a; /* ink: dark sections */
-  --black-2: #4f1420; /* deep ink: cards on dark, nav */
-  --black-3: #5a1725;
-  --line-dark: rgba(251, 244, 230, 0.18);
-  --ivory: #fbf4e6; /* paper */
-  --stone: #f4e8d2;
-  --line: #ead9be;
-  --ink: #6a1b2a;
-  --muted: #8c524c;
-  --muted-dark: #e6d3bc; /* soft text on ink */
-  --gold: #d99a16; /* marigold, on ink */
-  --gold-deep: #b81d2c; /* red accent on paper */
-  --white: #fffdf7;
+  /* Black for sophistication, white for a clean modern feel,
+     soft neutrals for balance, blue to tie it together. */
+  --black: #0b0b0c; /* dark sections, nav */
+  --black-2: #151517;
+  --black-3: #1f1f22;
+  --line-dark: rgba(255, 255, 255, 0.14);
+  --ivory: #fafaf8; /* white base */
+  --stone: #efede8; /* soft neutral */
+  --line: #e3e0d9;
+  --ink: #111111;
+  --muted: #5b5a57;
+  --muted-dark: #b9b8b3; /* soft text on black */
+  --gold: #8fb0ff; /* blue accent on black */
+  --gold-deep: #2449b8; /* blue accent on white and neutrals */
+  --blue: #2449b8; /* filled buttons */
+  --white: #ffffff;
   --radius: 2px;
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
@@ -133,14 +135,15 @@ h3 {
   font-size: 11px;
 }
 .btn-gold {
-  background: var(--gold);
-  color: var(--black);
+  background: var(--blue);
+  color: var(--white);
 }
 .btn-gold:hover {
-  background: var(--ivory);
+  background: var(--white);
+  color: var(--ink);
 }
 .btn-outline {
-  border-color: rgba(251, 244, 230, 0.45);
+  border-color: rgba(255, 255, 255, 0.45);
   color: var(--ivory);
 }
 .btn-outline:hover {
@@ -169,6 +172,9 @@ h3 {
 .logo-ai {
   color: var(--gold);
 }
+.footer .logo-word {
+  color: var(--ink);
+}
 .logo-sub {
   font-size: 9px;
   font-weight: 500;
@@ -188,7 +194,7 @@ h3 {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: rgba(79, 20, 32, 0.94);
+  background: rgba(11, 11, 12, 0.92);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--line-dark);
   color: var(--ivory);
@@ -227,7 +233,7 @@ h3 {
 }
 .hero {
   background:
-    radial-gradient(ellipse at 80% 0%, rgba(217, 154, 22, 0.1), transparent 55%),
+    radial-gradient(ellipse at 80% 0%, rgba(143, 176, 255, 0.1), transparent 55%),
     var(--black);
   color: var(--ivory);
 }
@@ -273,7 +279,7 @@ h3 {
   border: 1px solid var(--line-dark);
   border-radius: 6px;
   padding: 28px;
-  box-shadow: 0 40px 100px rgba(30, 6, 12, 0.5);
+  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.5);
 }
 .room-head {
   display: flex;
@@ -336,7 +342,7 @@ h3 {
   color: var(--muted-dark);
 }
 .tile-help {
-  background: rgba(217, 154, 22, 0.14);
+  background: rgba(143, 176, 255, 0.14);
   border-color: var(--gold);
 }
 .tile-help .tile-status {
@@ -468,7 +474,7 @@ h3 {
 }
 .platform-main {
   border-color: var(--gold);
-  background: linear-gradient(180deg, rgba(217, 154, 22, 0.08), rgba(217, 154, 22, 0) 70%), var(--black-2);
+  background: linear-gradient(180deg, rgba(143, 176, 255, 0.08), rgba(143, 176, 255, 0) 70%), var(--black-2);
 }
 .platform-status {
   align-self: flex-start;
@@ -594,11 +600,12 @@ h3 {
   max-width: 580px;
 }
 .cta .btn-dark {
-  background: var(--gold);
-  color: var(--black);
+  background: var(--blue);
+  color: var(--white);
 }
 .cta .btn-dark:hover {
-  background: var(--ivory);
+  background: var(--white);
+  color: var(--ink);
 }
 .cta-mail {
   margin-top: 24px;
@@ -610,7 +617,7 @@ h3 {
 
 /* Footer */
 .footer {
-  background: var(--ivory);
+  background: var(--white);
   border-top: 1px solid var(--line);
   padding: 48px 0;
 }
@@ -647,7 +654,7 @@ h3 {
 }
 .hero-photo {
   aspect-ratio: 4 / 5;
-  box-shadow: 0 40px 100px rgba(30, 6, 12, 0.5);
+  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.5);
 }
 .hero-photo img {
   object-position: 28% center;

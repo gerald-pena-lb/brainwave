@@ -1,19 +1,23 @@
 /*
- * AIrene page. Colors are AIrene's own palette (from the ai-rene program).
- * Type, spacing, buttons and layout follow the Borderless Education site.
+ * AIrene page. Colors, type, spacing, buttons and layout follow the
+ * Borderless Education site: black, white, soft neutrals and blue.
  * All text/background pairs below pass WCAG AA.
  */
 .ar {
-  --ar-ink: #6a1b2a;
-  --ar-ink-deep: #4f1420;
-  --ar-ink-soft: #8c524c;
-  --ar-paper: #fbf4e6;
-  --ar-card: #fffdf7;
-  --ar-line: #ead9be;
-  --ar-gold: #d99a16;
-  --ar-gold-soft: #f7e7c2;
-  --ar-red: #b81d2c;
-  --ar-red-soft: #fbe4e1;
+  /* Site palette: black, white, soft neutrals, blue. */
+  --ar-ink: #111111; /* text on light; dark section background uses --ar-black */
+  --ar-black: #0b0b0c;
+  --ar-ink-deep: #151517;
+  --ar-ink-soft: #5b5a57;
+  --ar-paper: #fafaf8;
+  --ar-stone: #efede8;
+  --ar-card: #ffffff;
+  --ar-line: #e3e0d9;
+  --ar-gold: #8fb0ff; /* blue accent on black */
+  --ar-blue: #2449b8; /* blue accent on light, filled buttons */
+  --ar-gold-soft: #e8eeff; /* soft blue tint */
+  --ar-red: #b42318; /* "Weak" and errors only */
+  --ar-red-soft: #fde8e6;
   color: var(--ar-ink);
 }
 
@@ -44,7 +48,7 @@
   width: 100%;
 }
 .ar-dark {
-  background: var(--ar-ink);
+  background: var(--ar-black);
   color: var(--ar-paper);
 }
 .ar-light {
@@ -52,7 +56,7 @@
   color: var(--ar-ink);
 }
 .ar-gold {
-  background: var(--ar-gold);
+  background: var(--ar-stone);
   color: var(--ar-ink);
 }
 
@@ -83,7 +87,7 @@
   letter-spacing: 0.32em;
   text-transform: uppercase;
   margin-bottom: 28px;
-  color: var(--ar-red);
+  color: var(--ar-blue);
 }
 .ar-eyebrow::before {
   content: "";
@@ -95,7 +99,7 @@
   color: var(--ar-gold);
 }
 .ar-gold .ar-eyebrow {
-  color: var(--ar-ink);
+  color: var(--ar-blue);
 }
 
 .ar-h1 {
@@ -132,7 +136,7 @@
   line-height: 1.7;
 }
 .ar-dark .ar-lead {
-  color: rgba(251, 244, 230, 0.92);
+  color: rgba(255, 255, 255, 0.92);
 }
 .ar-body {
   margin-top: 20px;
@@ -182,17 +186,18 @@
   transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
 }
 .ar-btn-gold:hover {
-  background: var(--ar-paper);
-}
-.ar-btn-ink:hover {
-  background: var(--ar-ink-deep);
-}
-.ar-btn-gold {
-  background: var(--ar-gold);
+  background: #ffffff;
   color: var(--ar-ink);
 }
+.ar-btn-ink:hover {
+  background: var(--ar-blue);
+}
+.ar-btn-gold {
+  background: var(--ar-blue);
+  color: #ffffff;
+}
 .ar-btn-outline {
-  border-color: rgba(251, 244, 230, 0.45);
+  border-color: rgba(255, 255, 255, 0.45);
   color: var(--ar-paper);
 }
 .ar-btn-outline:hover {
@@ -237,7 +242,9 @@
   color: var(--ar-ink);
 }
 .ar-gold .ar-model .ar-model-on {
-  color: var(--ar-gold-soft);
+  background: var(--ar-blue);
+  border-color: var(--ar-blue);
+  color: #ffffff;
 }
 
 /* ---------- skill bars ---------- */
@@ -298,8 +305,8 @@
   color: var(--ar-ink);
   border-radius: 6px;
   padding: 32px;
-  border-top: 3px solid var(--ar-gold);
-  box-shadow: 0 40px 100px rgba(30, 6, 12, 0.45);
+  border-top: 3px solid var(--ar-blue);
+  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.5);
 }
 .ar-profile-head {
   display: flex;
@@ -315,7 +322,7 @@
   font-weight: 600;
   letter-spacing: 0.26em;
   text-transform: uppercase;
-  color: var(--ar-red);
+  color: var(--ar-blue);
 }
 .ar-profile-name {
   margin-top: 6px;
@@ -333,7 +340,7 @@
 }
 .ar-focus {
   margin-top: 24px;
-  border-left: 2px solid var(--ar-gold);
+  border-left: 2px solid var(--ar-blue);
   background: var(--ar-gold-soft);
   border-radius: 2px;
   padding: 14px 18px;
@@ -364,10 +371,10 @@
   font-weight: 400;
 }
 .ar-card-bar {
-  border-top: 2px solid var(--ar-ink);
+  border-top: 2px solid var(--ar-blue);
 }
 .ar-card-ghost {
-  border-top: 1px solid rgba(251, 244, 230, 0.35);
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
   padding: 28px 0 0;
   transition: border-color 0.3s ease;
 }
@@ -380,7 +387,7 @@
 }
 .ar-card-ghost p {
   margin-top: 10px;
-  color: rgba(251, 244, 230, 0.85);
+  color: rgba(255, 255, 255, 0.85);
   font-weight: 400;
 }
 .ar-num {
@@ -476,7 +483,7 @@
 }
 .ar-step p {
   margin-top: 10px;
-  color: rgba(251, 244, 230, 0.85);
+  color: rgba(255, 255, 255, 0.85);
   font-size: 15px;
 }
 
@@ -533,7 +540,7 @@
   transition: background 0.3s ease, color 0.3s ease;
 }
 .ar-q:hover {
-  background: #5a1725;
+  background: #1f1f22;
 }
 .ar-q-on,
 .ar-q-on:hover {
@@ -600,7 +607,7 @@
   color: var(--ar-ink);
   border-radius: 6px;
   padding: 26px;
-  box-shadow: 0 30px 80px rgba(74, 46, 0, 0.25);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.25);
 }
 .ar-form-done-title {
   font-size: 24px;
@@ -656,7 +663,7 @@
   color: var(--ar-ink-soft);
 }
 .ar-type-on .ar-type-hint {
-  color: rgba(251, 244, 230, 0.9);
+  color: rgba(255, 255, 255, 0.9);
 }
 .ar-form-grid {
   display: grid;
@@ -764,7 +771,7 @@
 .ar-faq-plus {
   font-size: 22px;
   font-weight: 300;
-  color: var(--ar-red);
+  color: var(--ar-blue);
   transition: transform 0.3s ease;
 }
 .ar-faq-item[open] .ar-faq-plus {
@@ -806,7 +813,7 @@
   border-radius: 4px;
   aspect-ratio: 4 / 3;
   background: var(--ar-ink-deep);
-  box-shadow: 0 30px 80px rgba(30, 6, 12, 0.28);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.28);
 }
 .ar-photo img {
   object-fit: cover;
@@ -943,8 +950,8 @@
     gap: 12px;
   }
   .ar-dot-label {
-    background: var(--ar-ink, #6a1b2a);
-    color: #fbf4e6;
+    background: #0b0b0c;
+    color: #ffffff;
     border-radius: 2px;
     padding: 3px 8px;
     font-size: 10px;
@@ -964,14 +971,14 @@
     width: 7px;
     height: 7px;
     border-radius: 50%;
-    border: 1px solid #6a1b2a;
-    background: #fbf4e6;
-    box-shadow: 0 0 0 1px rgba(251, 244, 230, 0.6);
+    border: 1px solid #0b0b0c;
+    background: #ffffff;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.6);
     transition: all 0.3s ease;
   }
   .ar-dot-on .ar-dot-mark {
     width: 10px;
     height: 10px;
-    background: #d99a16;
+    background: #2449b8;
   }
 }
